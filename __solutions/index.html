@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Winterwatch | Christmas Tower Defense</title>
+    <link rel="stylesheet" href="css/game.css" />
+    <script defer src="js/world.js"></script>
+    <script defer src="js/art.js"></script>
+    <script defer src="js/game.js"></script>
+  </head>
+  <body>
+    <main>
+      <canvas
+        width="1200"
+        height="720"
+        aria-label="Winterwatch village"
+      ></canvas>
+      <nav>
+        <button id="sound" title="Sound (M)">Sound on</button
+        ><button id="music" title="Music (N)">Music off</button>
+      </nav>
+      <section id="title">
+        <div class="kicker">✦ &nbsp; CHRISTMAS TOWER DEFENSE &nbsp; ✦</div>
+        <h1>Winterwatch</h1>
+        <p>Protect Santa’s workshop through 10 waves.</p>
+        <div id="picker">
+          <button id="prev" aria-label="Previous village">‹</button
+          ><span id="map"></span
+          ><button id="next" aria-label="Next village">›</button>
+        </div>
+        <button class="red" id="start">Start defense &nbsp; ▶</button>
+      </section>
+      <section id="hud" hidden>
+        <header>
+          <strong id="village"></strong><span id="wave"></span
+          ><span id="hp"></span><span id="cash"></span
+          ><button id="speed" title="Speed (F)">1×</button
+          ><button id="pause" title="Pause (P)">Ⅱ</button>
+        </header>
+        <aside>
+          <div id="panel"></div>
+          <div id="hint"></div>
+          <button id="strike"></button><button id="send" class="red"></button>
+        </aside>
+      </section>
+      <section id="modal" hidden>
+        <article>
+          <div class="kicker">✦ &nbsp; WINTERWATCH &nbsp; ✦</div>
+          <h2></h2>
+          <p id="stats"></p>
+          <button class="red" id="resume">Resume</button
+          ><button id="restart">Restart</button
+          ><button id="home">Choose village</button>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,22 +1,17 @@
-# Christmas Game 5 — plan
-
-<!-- What is being built and why. Written before the code it governs. -->
+# Winterwatch
 
 ## Goal
 
-## Scope
+Defend Santa's workshop through ten waves in a desktop browser. A player opens __solutions/index.html offline.
 
-**In:**
+## Scope and approach
 
-**Out:**
-
-## Approach
+Two paths share five tower types, a sleigh strike and a final boss. Canvas draws the village and combat. HTML handles controls and summaries. Only the best score persists when browser storage permits.
 
 ## Verification
 
-<!-- How this is proven done. Name the deterministic check — a test suite, a floor, a
-     measurable outcome. "Looks right" is not verification. -->
+Check JavaScript syntax, local references and offline restrictions. Exercise both maps in headless Chrome over file URLs. Check construction, upgrades, waves, airstrikes, speed and end states. Inspect screenshots and browser errors.
 
 ## Open questions
 
-<!-- Move each one to __workflows/route.md's Decisions section as it settles. -->
+None.

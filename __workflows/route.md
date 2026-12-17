@@ -20,3 +20,5 @@ live; none of those belong in this folder.
 
 <!-- Append settled decisions with dates. Not open questions — those stay in conversation
      until they settle. -->
+
+- 2026-12-17. Winterwatch uses classic scripts and draws both villages and all sprites on Canvas. Web Audio synthesizes the score and effects. The game needs no network or installation.
